@@ -1,6 +1,6 @@
 Welcome to the TripPlanner-master wiki
 
-![Logo](https://i.imgur.com/tOeRBRL.png)
+![Logo](https://i.imgur.com/V40ioHU.png)
      
 # Trip Planner 
 

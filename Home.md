@@ -1,12 +1,10 @@
 Welcome to the TripPlanner-master wiki
 
 ![Logo](https://i.imgur.com/V40ioHU.png)
-     
+    
 # Trip Planner 
 
-_A demonstration application which allows us to implement MVP architecture pattern with a more simple and robust way. It includes use of firebase as a backend platform and a modular approach for making it reusable in future_
-
-
+> _A demonstration application which allows us to implement MVP architecture pattern with a more simple and robust way. It includes use of firebase as a backend platform and a modular approach for making it reusable in future_
 
 
 ## Setup
@@ -35,3 +33,23 @@ Guide : [https://firebase.google.com/docs/android/setup](Firebase)
 
 ![mvp](https://i.imgur.com/jf6F2pT.png)
 
+### Sample
+
+![Home](https://i.imgur.com/F26GYVg.png) 
+![Add](https://i.imgur.com/SYyNMAK.png)  
+![Detail](https://i.imgur.com/KyrLt5l.png)
+
+### RxJava
+
+**If you wish to see how can mvp be done with RxJava and Retrofit, here is a good quickstart demo:**
+
+**[https://github.com/HarinTrivedi/RxJava2Retrofit2Demo-master](RxJava-Retrofit)**
+
+***
+
+**//TODO : Connecting with Wear data-layer**
+
+
+***
+
+### [@Harry's Lab](https://github.com/HarinTrivedi)
